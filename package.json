@@ -1,0 +1,8 @@
+{
+  "name":"gather-radar",
+  "version":"0.9.0-rc.1",
+  "private":true,
+  "type":"module",
+  "license":"MIT",
+  "scripts":{"test":"node --test"}
+}
